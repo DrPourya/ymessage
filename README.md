@@ -27,7 +27,7 @@
 ### تماس
 - گرفتن و جواب دادن تماس سیم‌کارت اندروید از آیفون و مک
 - تماس ورودی روی آیفون با همان صفحه‌ی تماس خود iOS
-- صفحه‌ی تماس خروجی آشنا: اسپیکر، هولد، بی‌صدا، صفحه‌کلید و افزودن تماس
+- صفحه‌ی تماس خروجی آشنا: اسپیکر، هولد، بی‌صدا و صفحه‌کلید
 - نشان کیفیت در تماس خروجی: وای‌فای یعنی کیفیت بالا، بلوتوث یعنی کیفیت پایین
 - انتقال تماس بین گوشی و دستگاه دیگه، حتی وسط مکالمه روی مک
 - تماس‌های اخیر، بی‌پاسخ‌ها، تاریخچه‌ی هر مخاطب و پاک کردن تکی یا همه
@@ -147,7 +147,7 @@ Your SIM stays in the Android phone, and you handle its calls and texts on your 
 ### Calls
 - Make and answer the Android SIM's calls from iPhone and Mac
 - Incoming calls on iPhone use the native iOS call screen
-- A familiar outgoing call screen: speaker, hold, mute, keypad and add call
+- A familiar outgoing call screen: speaker, hold, mute and keypad
 - Call quality badge on outgoing calls: Wi-Fi means high quality, Bluetooth means low quality
 - Move a call between the phone and another device, including mid-call on the Mac
 - Recents, missed calls, per-contact history, delete one or all
