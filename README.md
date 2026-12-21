@@ -27,6 +27,6 @@ cd android && ./gradlew :app:assembleRelease
 
 ---
 
-<sub>Based on <a href="https://github.com/amirwmr/tether">Tether</a> (MIT), optimized. See <a href="LICENSE">LICENSE</a> and <a href="NOTICE">NOTICE</a>.</sub>
+<sub>Based on <a href="https://github.com/amirwmr/tether">Tether</a>, optimized. See <a href="LICENSE">LICENSE</a> and <a href="NOTICE">NOTICE</a>.</sub>
 
 </div>
