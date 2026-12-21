@@ -1,0 +1,24 @@
+/* English is the development language: keys are the English text. */
+"Code %@" = "Code %@";
+"Text message sound" = "Text message sound";
+"Missed call sound" = "Missed call sound";
+"Incoming call ringtone" = "Incoming call ringtone";
+"Automatic" = "Automatic";
+"Note" = "Note";
+"Chime" = "Chime";
+"Bell" = "Bell";
+"Pulse" = "Pulse";
+"Drop" = "Drop";
+"Silent" = "Silent";
+"Sounds" = "Sounds";
+"Installs the Home Screen profile: Safari opens, tap Allow, then install it in Settings." = "Installs the Home Screen profile: Safari opens, tap Allow, then install it in Settings.";
+"The ringtone changes from the next call. iOS plays it only while the phone is not on silent." = "The ringtone changes from the next call. iOS plays it only while the phone is not on silent.";
+"Add to Contacts" = "Add to Contacts";
+"Delete Contact" = "Delete Contact";
+"This contact will be deleted from this iPhone and the Android phone." = "This contact will be deleted from this iPhone and the Android phone.";
+"The contact is saved on this iPhone and the Android phone." = "The contact is saved on this iPhone and the Android phone.";
+"The Android phone is not connected." = "The Android phone is not connected.";
+"High Quality" = "High Quality";
+"Low Quality" = "Low Quality";
+"Wi-Fi, High Quality" = "Wi-Fi, High Quality";
+"Bluetooth, Low Quality" = "Bluetooth, Low Quality";

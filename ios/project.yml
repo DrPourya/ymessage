@@ -1,0 +1,156 @@
+# XcodeGen spec. Generate the project with:  cd ios && xcodegen generate
+name: ymessage
+options:
+  bundleIdPrefix: online.ymessage
+  deploymentTarget:
+    iOS: "16.0"
+    macOS: "14.4"
+  developmentLanguage: en
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    # Written by tools/release.sh from VERSION (MARKETING_VERSION without a pre-release suffix, as App Store rules
+    # want; CURRENT_PROJECT_VERSION = the Android versionCode). The release workflow checks they agree.
+    MARKETING_VERSION: "1.4.0"
+    CURRENT_PROJECT_VERSION: "1040099"
+    # Team, bundle id and display name come from Config/ymessage.xcconfig + Config/Local.xcconfig (docs/BUILD.md).
+    CODE_SIGN_STYLE: Automatic
+packages:
+  YMCore:
+    path: YMCore
+  Perception:
+    url: https://github.com/pointfreeco/swift-perception
+    from: 2.0.9
+targets:
+  ymessage:
+    type: application
+    platform: iOS
+    sources:
+      - path: ymessage
+    dependencies:
+      - package: YMCore
+        product: YMCore
+      - package: Perception
+        product: Perception
+    configFiles:
+      Debug: Config/ymessage.xcconfig
+      Release: Config/ymessage.xcconfig
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        INFOPLIST_FILE: ymessage/Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        SUPPORTS_MACCATALYST: NO
+        # Paid-team entitlements: Communication Notifications (sender's picture in notifications) and Default Calling
+        # App (com.apple.developer.calling-app, iOS 18.2+: tel: links open this app). tools/reinstall-ios.sh first builds with
+        # YM_ENTITLEMENTS=ymessage/Resources/ymessage.entitlements YM_COMM_NOTIFICATIONS=YES and falls back to
+        # these defaults (no entitlement) when the signing service refuses it.
+        YM_ENTITLEMENTS: ""
+        YM_COMM_NOTIFICATIONS: "NO"
+        CODE_SIGN_ENTITLEMENTS: $(YM_ENTITLEMENTS)
+  # The Mac client: its own SwiftUI app over YMCore. No sandbox: it types one-time codes into other apps.
+  YMessageMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: Mac
+      - path: ymessage/Model/Stores.swift
+      - path: ymessage/Model/ContactBook.swift
+      - path: ymessage/Model/ContactImport.swift
+      - path: ymessage/Model/ContactSync.swift
+      - path: ymessage/Views/LinkBadge.swift
+      - path: ymessage/Audio/VoiceCoder.swift
+      - path: ymessage/Views/Willy/WillyLight.swift
+      - path: ymessage/Views/Willy/WillyFace.swift
+      - path: ymessage/Views/Willy/WillyShader.swift
+      - path: ymessage/Resources/licences.txt
+        buildPhase: resources
+    dependencies:
+      - package: YMCore
+        product: YMCore
+    configFiles:
+      Debug: Config/ymessage.xcconfig
+      Release: Config/ymessage.xcconfig
+    info:
+      path: Mac/Info.plist
+      properties:
+        CFBundleDisplayName: ymessage
+        CFBundleDevelopmentRegion: fa
+        CFBundleLocalizations: [fa, en]
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSBluetoothAlwaysUsageDescription: برای وصل شدن به گوشی اندروید شما.
+        NSMicrophoneUsageDescription: برای صحبت کردن در تماس‌های گوشی اندروید شما.
+        NSContactsUsageDescription: برای نشان دادن مخاطبین همین مک و همگام کردنشان با گوشی اندروید.
+        NSCameraUsageDescription: برای اسکن کد جفت‌سازی روی گوشی اندروید.
+        NSLocalNetworkUsageDescription: برای وصل شدن به گوشی اندروید از راه وای‌فای.
+        NSBonjourServices: [_ymsg._tcp]
+    settings:
+      base:
+        PRODUCT_NAME: ymessage
+        PRODUCT_MODULE_NAME: YMessageMac
+        PRODUCT_BUNDLE_IDENTIFIER: $(YM_BUNDLE_ID).mac
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: NO
+        ENABLE_APP_SANDBOX: NO
+  YMTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: YMTests
+    dependencies:
+      - target: ymessage
+      - package: YMCore
+        product: YMCore
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: online.ymessage.tests
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/ymessage.app/ymessage
+        BUNDLE_LOADER: $(TEST_HOST)
+        CODE_SIGNING_ALLOWED: NO
+  # Drives the real screens in the Simulator with the Debug demo data (-YMDemo…, App/DemoData.swift): taps, menus,
+  # sheets, the call screen, Persian right to left. Run with the YMUI scheme (docs/TESTING.md).
+  YMUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: YMUITests
+    dependencies:
+      - target: ymessage
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: online.ymessage.uitests
+        TEST_TARGET_NAME: ymessage
+        TARGETED_DEVICE_FAMILY: "1,2"
+schemes:
+  YMessageMac:
+    build:
+      targets:
+        YMessageMac: all
+  ymessage:
+    build:
+      targets:
+        ymessage: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - YMTests
+      # The protocol / crypto / framing tests live in the YMCore package:
+      #   cd ios/YMCore && ./test.sh   (or open Package.swift in Xcode and press ⌘U)
+  # The UI tests on their own (a minute or three): tools/test-all.sh and CI run them after the unit tests.
+  YMUI:
+    build:
+      targets:
+        ymessage: all
+        YMUITests: [test]
+    test:
+      config: Debug
+      targets:
+        - YMUITests

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The keypad's delete key. Drawn for the Phone pages; tinted at runtime. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="@android:color/white" android:strokeWidth="1.7" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8.6,5.5H19a2,2 0 0,1 2,2v9a2,2 0 0,1 -2,2H8.6L2.8,12z M11.5,9.2l5.6,5.6 M17.1,9.2l-5.6,5.6" />
+</vector>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day palette; values-night holds the night one. -->
+<resources>
+    <color name="accent">#007AFF</color>
+    <color name="background">#F2F2F7</color>
+    <color name="surface">#B3FFFFFF</color>
+    <color name="line">#14000000</color>
+    <color name="text">#0B0D12</color>
+    <color name="muted">#8C0B0D12</color>
+    <color name="ok">#34C759</color>
+    <color name="warn">#FF9500</color>
+    <color name="bad">#FF3B30</color>
+    <color name="icon_bg">#0E1314</color>
+    <color name="glass">#73FFFFFF</color>
+    <color name="glass_edge">#FFFFFFFF</color>
+    <color name="glass_shine">#80FFFFFF</color>
+    <!-- The call screen's Accept / End circles: the same strong green and red in light and dark, as on the iPhone. -->
+    <color name="call_accept">#30C25A</color>
+    <color name="call_end">#F0443A</color>
+    <color name="key">#0F000000</color>
+    <color name="glass_glow">#F2FFFFFF</color>
+    <bool name="light_bars">true</bool>
+    <!-- The Phone pages, in iOS's own colours. -->
+    <color name="ios_blue">#007AFF</color>
+    <color name="tab_chosen">#007AFF</color>
+    <color name="ios_red">#FF3B30</color>
+    <color name="ios_bg">#FFFFFF</color>
+    <color name="ios_key">#E5E5EA</color>
+    <!-- The keypad keys' glass: the key colour, a little clear so the rim and the swell read as glass. -->
+    <color name="ios_key_glass">#D9E5E5EA</color>
+    <color name="ios_fill">#1F767680</color>
+    <!-- The chosen tab's pill in the glass tab bar: darker than the bar, as on iOS. -->
+    <color name="tab_pill">#14000000</color>
+    <color name="ios_card">#FFFFFF</color>
+</resources>

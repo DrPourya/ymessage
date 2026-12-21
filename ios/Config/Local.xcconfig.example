@@ -1,0 +1,4 @@
+// Copy to Local.xcconfig (same folder; git-ignored) and fill in your own values, then run `xcodegen generate`.
+YM_TEAM_ID = ABCDE12345
+YM_BUNDLE_ID = com.yourname.ymessage
+YM_DISPLAY_NAME = ymessage

@@ -1,0 +1,11 @@
+# Copy to local.properties (git-ignored). Android Studio writes sdk.dir for you.
+sdk.dir=/path/to/Android/sdk
+
+# Optional: a mirror of Google's Maven repository, if dl.google.com is not reachable from your network.
+# ym.googleMavenMirror=https://example.com/maven/google
+
+# Optional: sign release builds with your own key (otherwise the debug key in ~/.android is used).
+# ym.signing.storeFile=/path/to/release.jks
+# ym.signing.storePassword=...
+# ym.signing.keyAlias=ymessage
+# ym.signing.keyPassword=...

@@ -1,0 +1,5 @@
+"NSBluetoothAlwaysUsageDescription" = "To connect to your Android phone.";
+"NSMicrophoneUsageDescription" = "To talk in your Android phone’s calls.";
+"NSContactsUsageDescription" = "To show the names and pictures of this Mac’s contacts.";
+"NSCameraUsageDescription" = "To scan the pairing code on your Android phone.";
+"NSLocalNetworkUsageDescription" = "To connect to your Android phone over Wi-Fi.";

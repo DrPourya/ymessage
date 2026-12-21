@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>fa</string>
+	<key>CFBundleDisplayName</key>
+	<string>ymessage</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>fa</string>
+		<string>en</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>برای وصل شدن به گوشی اندروید شما.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_ymsg._tcp</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>برای اسکن کد جفت‌سازی روی گوشی اندروید.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>برای نشان دادن مخاطبین همین مک و همگام کردنشان با گوشی اندروید.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>برای وصل شدن به گوشی اندروید از راه وای‌فای.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>برای صحبت کردن در تماس‌های گوشی اندروید شما.</string>
+</dict>
+</plist>

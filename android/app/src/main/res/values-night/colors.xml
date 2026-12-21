@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Night palette; values holds the day one. -->
+<resources>
+    <color name="accent">#0A84FF</color>
+    <color name="background">#000000</color>
+    <color name="surface">#12FFFFFF</color>
+    <color name="line">#1AFFFFFF</color>
+    <color name="text">#F2F4F8</color>
+    <color name="muted">#99FFFFFF</color>
+    <color name="ok">#30D158</color>
+    <color name="warn">#FF9F0A</color>
+    <color name="bad">#FF453A</color>
+    <color name="icon_bg">#0E1314</color>
+    <color name="glass">#A6262628</color>
+    <color name="glass_edge">#66FFFFFF</color>
+    <color name="glass_shine">#26FFFFFF</color>
+    <color name="key">#1FFFFFFF</color>
+    <color name="glass_glow">#4DFFFFFF</color>
+    <bool name="light_bars">false</bool>
+    <color name="ios_blue">#0A84FF</color>
+    <color name="tab_chosen">#64AEFF</color>
+    <color name="ios_red">#FF453A</color>
+    <color name="ios_bg">#000000</color>
+    <color name="ios_key">#333333</color>
+    <!-- The keypad keys' glass: the key colour, a little clear so the rim and the swell read as glass. -->
+    <color name="ios_key_glass">#D9333333</color>
+    <color name="ios_fill">#3D767680</color>
+    <!-- The chosen tab's pill in the glass tab bar: darker than the bar, as on iOS. -->
+    <color name="tab_pill">#59000000</color>
+    <color name="ios_card">#1C1C1E</color>
+</resources>

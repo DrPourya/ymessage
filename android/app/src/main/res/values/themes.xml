@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.ymessage" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar" />
+    <style name="Base.YMDialog" parent="@android:style/Theme.DeviceDefault.Light.Dialog.Alert" />
+    <style name="Theme.ymessage" parent="@style/Base.ymessage">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:colorPrimary">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:alertDialogTheme">@style/Theme.ymessage.Dialog</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+    </style>
+    <!-- See-through only while the dialer grows from Home's round button or shrinks back into it (ScreenMotion). -->
+    <style name="Theme.ymessage.Reveal" parent="@style/Theme.ymessage">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="Theme.ymessage.Dialog" parent="@style/Base.YMDialog">
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+</resources>

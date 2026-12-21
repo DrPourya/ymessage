@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A person cut out of a filled circle, as iOS's Contacts tab. The cut-outs wind the other way, so they stay holes on
+     Android 6 too (fillType needs 7). Tinted at runtime. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="@android:color/white"
+        android:pathData="M12,2a10,10 0 1,1 0,20a10,10 0 1,1 0,-20z
+            M12,5.4a3.7,3.7 0 1,0 0,7.4a3.7,3.7 0 1,0 0,-7.4z
+            M4.3,18.4A10,10 0 0,0 19.7,18.4C18,15.9 15.2,14.6 12,14.6S6,15.9 4.3,18.4z" />
+</vector>
