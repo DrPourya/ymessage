@@ -22,17 +22,66 @@
 
 سیم‌کارت توی گوشی اندرویده، ولی تماس و پیامکش رو روی آیفون و مک جواب می‌دی. گوشی اندروید می‌تونه ته کیف بمونه؛ وقتی کسی زنگ می‌زنه، آیفونت زنگ می‌خوره.
 
-## امکانات
+## همه‌ی امکانات، با جزئیات
 
-- تماس گرفتن و جواب دادن از آیفون و مک، با بلندگو، هولد و بی‌صدا
-- خوندن و فرستادن پیامک با سیم‌کارت گوشی اندروید، و پین کردن گفتگوها
-- یکی شدن مخاطبین دستگاه‌ها، همراه با ادغام کارت‌های تکراری، عکس و فیوریت‌ها
-- صفحه‌کلید شماره‌گیری، کد دستوری اپراتور و انتخاب سیم‌کارت
-- کد یک‌بارمصرف بانک روی مک خودش کپی می‌شه
-- اتصال مستقیم و رمزنگاری سرتاسری، بدون سرور واسط
-- اتصال با وای‌فای، هات‌اسپات یا بلوتوث؛ ویلی حواسش هست ارتباط قطع نشه
-- ظاهر آشنا، شبیه برنامه‌ی تماس و پیام خود آیفون
-- خبر دادن نسخه‌ی جدید داخل برنامه
+### تماس
+- گرفتن و جواب دادن تماس سیم‌کارت اندروید از آیفون و مک
+- تماس ورودی روی آیفون با همان صفحه‌ی تماس خود iOS
+- صفحه‌ی تماس خروجی آشنا: اسپیکر، هولد، بی‌صدا، صفحه‌کلید و افزودن تماس
+- نشان کیفیت در تماس خروجی: وای‌فای یعنی کیفیت بالا، بلوتوث یعنی کیفیت پایین
+- انتقال تماس بین گوشی و دستگاه دیگه، حتی وسط مکالمه روی مک
+- تماس‌های اخیر، بی‌پاسخ‌ها، تاریخچه‌ی هر مخاطب و پاک کردن تکی یا همه
+- انتخاب سیم‌کارت برای تماس در گوشی‌های دو سیم
+- ریجکت و مسدود کردن مزاحم
+
+### شماره‌گیر
+- صفحه‌کلید شبیه آیفون، با پیشنهاد مخاطب هنگام تایپ
+- پیست کردن شماره و جابه‌جا کردن نشانگر برای اصلاح وسط شماره
+- نگه داشتن دکمه‌ی پاک کردن، پشت سر هم پاک می‌کنه
+- افزودن شماره‌ی ناشناس به مخاطبین از صفحه‌کلید، لیست تماس و پروفایل
+- کد دستوری اپراتور (USSD)
+
+### پیامک
+- خوندن، فرستادن، جواب دادن و فوروارد کردن با سیم‌کارت گوشی اندروید
+- پین کردن گفتگوها، خونده‌شده و خونده‌نشده، بی‌صدا کردن هشدار یه گفتگو
+- انتخاب چندتایی و پاک کردن پیام یا کل گفتگو
+- تشخیص کد یک‌بارمصرف بانک؛ روی مک خودش کپی می‌شه و شماره‌ی سفارش و پیگیری با کد اشتباه گرفته نمی‌شه
+- متن فارسی و انگلیسی هر خط با جهت درست
+
+### مخاطبین
+- سینک مخاطب تازه بین اندروید، آیفون و مک
+- ادغام کارت‌هایی که شماره‌ی مشترک دارن، با نگه داشتن باکیفیت‌ترین عکس
+- عکس مخاطب آیفون در اولویت
+- فیوریت‌های مشترک بین دستگاه‌ها
+- ساختن و پاک کردن مخاطب
+
+### اتصال (ویلی)
+- جفت‌سازی با اسکن یه کد، بدون ثبت‌نام و کد تأیید
+- اتصال مستقیم روی وای‌فای، هات‌اسپات یا بلوتوث، بدون اینترنت و سرور
+- وای‌فای در اولویته و بلوتوث همیشه آماده‌ی بیدار کردن و پشتیبانی
+- اگه بلوتوث یا هات‌اسپات گوشی اندروید خاموش باشه، برنامه می‌تونه خودش روشنش کنه
+- بعد از قطع شدن خودش دوباره وصل می‌شه
+- ویلی وضعیت رو نشون می‌ده: آبی و خندون یعنی وصل، قرمز و ناراحت یعنی قطع
+- وصل بودن چند دستگاه هم‌زمان (مثلاً آیفون و مک)
+
+### ظاهر
+- چیدمان و منوها به سبک تماس و پیام خود آیفون
+- شیشه‌ی مایع، حالت روشن و تاریک
+- آیکون‌های جدای تماس و پیام روی صفحه‌ی آیفون
+- صدای زنگ، پیام و تماس بی‌پاسخ قابل انتخاب
+
+### مک
+- برنامه‌ی مستقل با لیست پیام‌ها، تماس‌ها و مخاطبین
+- کارت‌های شناور برای تماس و کد یک‌بارمصرف
+- پس‌زمینه‌ی دلخواه برای چت: عکس خودت یا طیف‌های رنگی آماده
+- ذخیره‌ی مخاطبین توی Contacts خود مک
+- وضعیت گوشی: باتری، سیم‌کارت‌ها و سیگنال
+- اجرا هنگام ورود به مک، زبان فارسی یا انگلیسی
+
+### ابزارها و پشتیبانی
+- پیدا کردن گوشی اندروید با زنگ زدن بهش
+- گزارش مشکل از داخل برنامه، چت با پشتیبانی و فرستادن عکس
+- خبر دادن نسخه‌ی تازه
 
 ## دانلود
 
@@ -93,17 +142,66 @@ UQCya3z8ymVGtLzU4PdN3hlUGL-tW7AJUcvQ7BnFfzk-XGVO
 
 Your SIM stays in the Android phone, and you handle its calls and texts on your iPhone or Mac. The Android phone can stay in your bag: when someone calls, your iPhone rings.
 
-## Features
+## Every feature, in detail
 
-- Make and answer calls from iPhone and Mac, with speaker, hold and mute
-- Read and send SMS through the Android phone's SIM, and pin conversations
-- Contacts are merged across devices, including duplicate cards, photos and favourites
-- Dial pad, operator USSD codes and SIM selection
-- Bank one-time codes are copied automatically on the Mac
-- Direct, end-to-end encrypted connection with no relay server
-- Works over Wi-Fi, hotspot or Bluetooth, and Willy keeps the link alive
-- A familiar look, close to the iPhone's own Phone and Messages apps
-- In-app notice when a new version is out
+### Calls
+- Make and answer the Android SIM's calls from iPhone and Mac
+- Incoming calls on iPhone use the native iOS call screen
+- A familiar outgoing call screen: speaker, hold, mute, keypad and add call
+- Call quality badge on outgoing calls: Wi-Fi means high quality, Bluetooth means low quality
+- Move a call between the phone and another device, including mid-call on the Mac
+- Recents, missed calls, per-contact history, delete one or all
+- SIM selection for calls on dual-SIM phones
+- Decline and block unwanted callers
+
+### Dialer
+- iPhone-style keypad with contact suggestions while typing
+- Paste a number and move the cursor to fix digits in the middle
+- Hold delete to keep erasing
+- Add an unknown number to contacts from the keypad, recents or profile
+- Operator USSD codes
+
+### Messages
+- Read, send, reply and forward through the Android SIM
+- Pin conversations, mark read or unread, hide alerts per conversation
+- Multi-select to delete messages or whole conversations
+- One-time code detection; copied automatically on the Mac, and order or tracking numbers are not mistaken for codes
+- Each line of Persian or English text gets the right direction
+
+### Contacts
+- New contacts sync between Android, iPhone and Mac
+- Cards sharing a number are merged and the sharpest photo is kept
+- The iPhone contact photo takes priority
+- Shared favourites across devices
+- Create and delete contacts
+
+### Connection (Willy)
+- Pair by scanning a code, with no sign-up or verification
+- Direct link over Wi-Fi, hotspot or Bluetooth, with no internet or server
+- Wi-Fi is preferred; Bluetooth stays ready to wake and back up
+- If Bluetooth or the hotspot is off on the Android phone, the app can switch it on
+- Reconnects by itself after a drop
+- Willy shows the state: blue and smiling when linked, red and sad when not
+- Several devices at once (for example iPhone and Mac)
+
+### Look
+- Layout and menus in the style of the iPhone's Phone and Messages
+- Liquid Glass, light and dark mode
+- Separate Phone and Messages icons on the iPhone Home Screen
+- Selectable ringtone, message and missed-call sounds
+
+### Mac
+- A standalone app with messages, calls and contacts
+- Floating cards for calls and one-time codes
+- Custom chat background: your own photo or ready-made gradients
+- Contacts saved into the Mac's own Contacts
+- Phone status: battery, SIM cards and signal
+- Launch at login, Persian or English
+
+### Tools and support
+- Find your Android phone by ringing it
+- Report a problem in the app, chat with support and send photos
+- New version notice
 
 ## Download
 
